@@ -5,7 +5,7 @@ on:
     branches: [main]
   workflow_dispatch:
 
-# Write access is only used to leave the result in the "result" branch.
+# Write access is only used to leave the result in the "result-<os>" branches.
 permissions:
   contents: write
 
@@ -19,7 +19,12 @@ env:
 
 jobs:
   ipa:
-    runs-on: macos-26
+    # Two kinds of Mac: Apple silicon runners are sometimes out of capacity.
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-26-intel, macos-26]
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
@@ -76,11 +81,12 @@ jobs:
           mkdir -p Payload && cp -R "$app" Payload/
           zip -qry "$GITHUB_WORKSPACE/shell.ipa" Payload
 
-      - name: Leave the result and the logs in the "result" branch
+      - name: Leave the result and the logs in the "result-<os>" branch
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
           STATE: ${{ job.status }}
+          BRANCH: result-${{ matrix.os }}
         run: |
           r="$RUNNER_TEMP/result"
           mkdir -p "$r"
@@ -88,7 +94,7 @@ jobs:
           cp shell.ipa "$r/" || true
           echo "$STATE $GITHUB_SHA $GITHUB_RUN_ID" > "$r/state.txt"
           cd "$r"
-          git init -q -b result
+          git init -q -b "$BRANCH"
           git add -A
           git -c user.name="github-actions" -c user.email="github-actions@users.noreply.github.com" commit -qm "Result: $STATE"
-          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" result
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$BRANCH"
