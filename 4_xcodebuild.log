@@ -1,0 +1,463 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild archive -project Game.xcodeproj -scheme Game -configuration Release -destination generic/platform=iOS -archivePath Game.xcarchive CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY= DEVELOPMENT_TEAM= PROVISIONING_PROFILE_SPECIFIER= CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=NO
+
+Build settings from command line:
+    CODE_SIGN_IDENTITY = 
+    CODE_SIGN_STYLE = Manual
+    CODE_SIGNING_ALLOWED = NO
+    CODE_SIGNING_REQUIRED = NO
+    DEVELOPMENT_TEAM = 
+    PROVISIONING_PROFILE_SPECIFIER = 
+
+note: Using codesigning identity override: 
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'Game' in project 'Game' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch arm64 -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -x c++ -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/ibtool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch arm64 -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/_temp/xcode/Game/Images.xcassets
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 7484e20c9b0fc014e2e55b997e080c73
+Build description path: /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/XCBuildData/7484e20c9b0fc014e2e55b997e080c73.xcbuilddata
+CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation
+    cd /Users/runner/work/_temp/xcode/Game.xcodeproj
+    builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation
+
+CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath
+    cd /Users/runner/work/_temp/xcode/Game.xcodeproj
+    builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath
+
+ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+    cd /Users/runner/work/_temp/xcode/Game.xcodeproj
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -o /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+
+CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath
+    cd /Users/runner/work/_temp/xcode/Game.xcodeproj
+    builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath
+
+SignatureCollection /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos/Game.xcframework-ios.signature
+    cd /Users/runner/work/_temp/xcode/Game.xcodeproj
+    builtin-collectSignature --input /Users/runner/work/_temp/xcode/Game.xcframework --output /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos/Game.xcframework-ios.signature --info platform ios --info library libgodot.a
+
+SignatureCollection /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos/MoltenVK.xcframework-ios.signature
+    cd /Users/runner/work/_temp/xcode/Game.xcodeproj
+    builtin-collectSignature --input /Users/runner/work/_temp/xcode/MoltenVK.xcframework --output /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos/MoltenVK.xcframework-ios.signature --info platform ios --info library libMoltenVK.a
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game-02f4bd62de889247d9ec990c6b7672c6-VFS-iphoneos/all-product-headers.yaml
+    cd /Users/runner/work/_temp/xcode/Game.xcodeproj
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game-02f4bd62de889247d9ec990c6b7672c6-VFS-iphoneos/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/_temp/xcode/Game.xcodeproj
+    builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/ExplicitPrecompiledModules
+    cd /Users/runner/work/_temp/xcode/Game.xcodeproj
+    builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/EagerLinkingTBDs/Release-iphoneos
+    cd /Users/runner/work/_temp/xcode/Game.xcodeproj
+    builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/EagerLinkingTBDs/Release-iphoneos
+
+CreateBuildDirectory /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos
+    cd /Users/runner/work/_temp/xcode/Game.xcodeproj
+    builtin-create-build-directory /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos
+
+ProcessXCFramework /Users/runner/work/_temp/xcode/MoltenVK.xcframework /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos/libMoltenVK.a ios
+    cd /Users/runner/work/_temp/xcode/Game.xcodeproj
+    builtin-process-xcframework --xcframework /Users/runner/work/_temp/xcode/MoltenVK.xcframework --platform ios --target-path /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos
+
+ProcessXCFramework /Users/runner/work/_temp/xcode/Game.xcframework /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos/libgodot.a ios
+    cd /Users/runner/work/_temp/xcode/Game.xcodeproj
+    builtin-process-xcframework --xcframework /Users/runner/work/_temp/xcode/Game.xcframework --platform ios --target-path /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game.SwiftFileList (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game.SwiftConstValuesFileList (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game_const_extract_protocols.json (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game.LinkFileList (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game-OutputFileMap.json (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/82b82416624d2658e5098eb0a28c15c5-common-args.resp (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/82b82416624d2658e5098eb0a28c15c5-common-args.resp
+'-std=gnu++11' '-stdlib=libc++' -fmodules -fno-cxx-modules -gmodules '-fmodules-cache-path=/Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex' -fpascal-strings -Os -g '-fvisibility=hidden' -fvisibility-inlines-hidden -iquote /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-generated-files.hmap -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-own-target-headers.hmap -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-all-target-headers.hmap -iquote /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-project-headers.hmap -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos/include -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/DerivedSources-normal/arm64 -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/DerivedSources/arm64 -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/DerivedSources -F/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos -F. -FGame -FGame.xcframework -FMoltenVK.xcframework -Flibgodot_camera.visionos.debug.xcframework -Flibgodot_camera.visionos.release.xcframework -FGame/dylibs -FGame.xcframework/ios-arm64 -FGame.xcframework/ios-arm64_x86_64-simulator -FMoltenVK.xcframework/ios-arm64 -FMoltenVK.xcframework/ios-arm64_x86_64-simulator -Flibgodot_camera.visionos.debug.xcframework/xros-arm64 -Flibgodot_camera.visionos.debug.xcframework/xros-arm64-simulator -Flibgodot_camera.visionos.release.xcframework/xros-arm64 -Flibgodot_camera.visionos.release.xcframework/xros-arm64-simulator
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game.hmap (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game.DependencyStaticMetadataFileList (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game.DependencyMetadataFileList (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-project-headers.hmap (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-own-target-headers.hmap (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-generated-files.hmap (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-all-target-headers.hmap (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-all-non-framework-target-headers.hmap (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    write-file /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-all-non-framework-target-headers.hmap
+
+SymLink /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos/Game.app ../../InstallationBuildProductsLocation/Applications/Game.app (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    /bin/ln -sfh ../../InstallationBuildProductsLocation/Applications/Game.app /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos/Game.app
+
+MkDir /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    /bin/mkdir -p /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app
+
+MkDir /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/assetcatalog_output/unthinned (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    /bin/mkdir -p /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/assetcatalog_output/thinned (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    /bin/mkdir -p /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/assetcatalog_output/thinned
+
+CpResource /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/PrivacyInfo.xcprivacy /Users/runner/work/_temp/xcode/PrivacyInfo.xcprivacy (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks /Users/runner/work/_temp/xcode/PrivacyInfo.xcprivacy /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app
+
+GenerateAssetSymbols /Users/runner/work/_temp/xcode/Game/Images.xcassets (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/_temp/xcode/Game/Images.xcassets --compile /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/assetcatalog_generated_info.plist --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 15.0 --platform iphoneos --bundle-identifier org.example.game --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CpResource /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/Game.pck /Users/runner/work/_temp/xcode/Game.pck (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks /Users/runner/work/_temp/xcode/Game.pck /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app
+
+CopyStringsFile /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/en.lproj/InfoPlist.strings /Users/runner/work/_temp/xcode/Game/en.lproj/InfoPlist.strings (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    builtin-copyStrings --validate --outputencoding binary --outfilename InfoPlist.strings --outdir /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/en.lproj -- /Users/runner/work/_temp/xcode/Game/en.lproj/InfoPlist.strings
+/Users/runner/work/_temp/xcode/Game/en.lproj/InfoPlist.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'Game' from project 'Game')
+
+CompileStoryboard /Users/runner/work/_temp/xcode/Game/Launch\ Screen.storyboard (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/ibtool --errors --warnings --notices --module Game --output-partial-info-plist /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Launch\ Screen-SBPartialInfo.plist --auto-activate-custom-fonts --target-device iphone --target-device ipad --minimum-deployment-target 15.0 --output-format human-readable-text /Users/runner/work/_temp/xcode/Game/Launch\ Screen.storyboard --compilation-directory /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build
+
+CompileAssetCatalogVariant thinned /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app /Users/runner/work/_temp/xcode/Game/Images.xcassets (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/_temp/xcode/Game/Images.xcassets --compile /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 15.0 --platform iphoneos
+/* com.apple.actool.compilation-results */
+/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver Game normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Game -O @/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios15.0 -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos -F /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos -F . -F Game -F Game.xcframework -F MoltenVK.xcframework -F libgodot_camera.visionos.debug.xcframework -F libgodot_camera.visionos.release.xcframework -F Game/dylibs -F Game.xcframework/ios-arm64 -F Game.xcframework/ios-arm64_x86_64-simulator -F MoltenVK.xcframework/ios-arm64 -F MoltenVK.xcframework/ios-arm64_x86_64-simulator -F libgodot_camera.visionos.debug.xcframework/xros-arm64 -F libgodot_camera.visionos.debug.xcframework/xros-arm64-simulator -F libgodot_camera.visionos.release.xcframework/xros-arm64 -F libgodot_camera.visionos.release.xcframework/xros-arm64-simulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-generated-files.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-own-target-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-project-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game-Swift.h -import-objc-header /Users/runner/work/_temp/xcode/Game/dummy.h -working-directory /Users/runner/work/_temp/xcode -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_stddef-DM9FIK1TI14UIQLTPTSDRJRH8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/SwiftShims-72SLMYIIT0DF0R4G8CULVMIGB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/ptrcheck-F4E3AJ5OSHOZ9IBB2GP04PWWI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/ptrauth-DABL4NITE6FI9XGP0U5ICP5U7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_stdarg-AWNHK52NN9LOBSP9B3ES6N4JP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_AvailabilityInternal-D134KYCM5B7H7LEX0UZ8E87OC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_float-2YO6PSBAHJ04WO49MXMPSPE2E.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_stdbool-F2JDNPQEX6SQ9OSYLY30YZQUK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_SwiftConcurrencyShims-11WQO0U6NUPEG5KX0XIBPK7HV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/DeveloperToolsSupport-EMHRDK0O1ZXXZII2U7HYGBAAB.pcm
+
+LinkStoryboards (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/ibtool --errors --warnings --notices --module Game --target-device iphone --target-device ipad --minimum-deployment-target 15.0 --output-format human-readable-text --link /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Launch\ Screen.storyboardc
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_DarwinFoundation1-AVQP07R3FLQDOZLLLTSBQE6KZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_DarwinFoundation2-CHABC5SS8N2OTC0RLF1PF00IL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_limits-5XLAGNJNMUIA35MLR9224J96G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_stdint-1IVO0O4NH45TV1AYF52FCLU39.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_tgmath-54R3DMFU6DS0GI3Z1X2FGPB20.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/sys_types-6VUOHF7N0NSAAA8P9FPHKE8W6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_stdatomic-9060L4NKPD5ER5I6FJ57E8WVA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_DarwinFoundation3-DT13DYQO20ZPMHDX5CDK95E4D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_intrinsics-99O65VBQ24FR6L5LL9JW9AR1W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/_Builtin_inttypes-AMA2B4Y7QBKPABLXFSRFWCL9N.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Darwin-D9UWKS8G5A983R1DJ4W24YSKP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/simd-CLUOIJ1OU38JUV8Q94GRO1JFW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/MachO-B6RJ1U22Q2HMP7YR9Z0P7VQ0Z.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/ObjectiveC-UL57PEN9KLSC4RHLEIGY3HA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/os_object-E4IBKKHD0T0YBYBJLG4YXIM1L.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/os_workgroup-32Z9ZWHZO4UN3G5VTRHGO9J2G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Dispatch-9CU9L6AJGABEPEK1MML5WOJEH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/CoreFoundation-AJVBJNWJLXSNXAG6CFR83HFOF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/XPC-4PB7SR0PM1G3Z1V4ERK8LTRR6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/os-1REBWOFRQ4PBO7QOUF0V31OPU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/CoreGraphics-1G5052L8UUCYJ9W6QLENAXY9U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/CFNetwork-4AKTMCE1W2AF00ZV9XZ8XN8BU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Security-CIWSTZAS0BOTYSHUXXOWYSEX5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Spatial-66ZFZVSPF6NR4DI3VRZP5OD1H.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/ImageIO-DO2T5X90PE8HDHJGTWQBWNA65.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/CoreText-7G27BMK29AJO8FLDTQX72AKIO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Foundation-1X62Q4Y5CFD79X7DK8WGN1XR7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/CoreTransferable-AAQIWS8UG8MGA4ZNEWBZ2W2IY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/UniformTypeIdentifiers-5SQL832U5YS5P4OFS71ZU71ZH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/UIUtilities-68BP72D2ARRWVKR5ND13PTZHD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/UserNotifications-9XZE59KS9YG29GOP295XNSED9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/DataDetection-D4KJ1S9E4WLZ9667PTN5AXI9K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/OSLog-DKEX056QW3YCNCO6DBH0EAM0E.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/CoreData-3FH3JHVLSCG105NRLU6T3RF4G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/IOSurface-5JX3VCZ80M38F2Z6PCGNGZCAT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Accessibility-ZCOQIL8YWBFQ0TLBXFB2N57I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/FileProvider-2IGH0JAASCWFWTHH3HQB16NAT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Symbols-3Z96XHQKJOEPY4CGQ63YIUGXQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Metal-DNRDTVJ2K7CPTS3LY6NISTWHE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/OpenGLES-457SP2TZA6UHDMTKTCX1NW350.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/CoreVideo-BZMXU0P2Z8IQSJANCXSICOTKV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/CoreImage-27LC9VRXJDFZFMFSKO9E5CY0O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/QuartzCore-566Q57FTIWBTHFMCCY09MABDC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/SwiftUICore-9DIEMH4Z9T64AGJB2R6KD3EOR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/UIKit-EXU98BO9TKBKUJMALVDROIG6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/SwiftUI-6B305YEGM6ZJ1GCRJMNGN14J6.pcm
+
+SwiftGeneratePch normal arm64 Compiling\ bridging\ header (in target 'Game' from project 'Game')
+1 warning generated.
+/Users/runner/work/_temp/xcode/Game/dummy.h:31:9: warning: #pragma once in main file
+29 | /**************************************************************************/
+30 | 
+31 | #pragma once
+   |         `- warning: #pragma once in main file
+32 | 
+33 | // #import <Foundation/Foundation.h>
+
+SwiftDriverJobDiscovery normal arm64 Compiling bridging header (in target 'Game' from project 'Game')
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ Game (in target 'Game' from project 'Game')
+
+EmitSwiftModule normal arm64 (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    
+
+SwiftCompile normal arm64 Compiling\ GeneratedAssetSymbols.swift /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Game' from project 'Game')
+
+SwiftCompile normal arm64 /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    
+
+SwiftCompile normal arm64 Compiling\ dummy.swift /Users/runner/work/_temp/xcode/Game/dummy.swift (in target 'Game' from project 'Game')
+
+SwiftCompile normal arm64 /Users/runner/work/_temp/xcode/Game/dummy.swift (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    
+
+SwiftDriverJobDiscovery normal arm64 Compiling dummy.swift (in target 'Game' from project 'Game')
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for Game (in target 'Game' from project 'Game')
+
+SwiftDriver\ Compilation\ Requirements Game normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Game -O @/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios15.0 -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos -F /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos -F . -F Game -F Game.xcframework -F MoltenVK.xcframework -F libgodot_camera.visionos.debug.xcframework -F libgodot_camera.visionos.release.xcframework -F Game/dylibs -F Game.xcframework/ios-arm64 -F Game.xcframework/ios-arm64_x86_64-simulator -F MoltenVK.xcframework/ios-arm64 -F MoltenVK.xcframework/ios-arm64_x86_64-simulator -F libgodot_camera.visionos.debug.xcframework/xros-arm64 -F libgodot_camera.visionos.debug.xcframework/xros-arm64-simulator -F libgodot_camera.visionos.release.xcframework/xros-arm64 -F libgodot_camera.visionos.release.xcframework/xros-arm64-simulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-generated-files.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-own-target-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-project-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game-Swift.h -import-objc-header /Users/runner/work/_temp/xcode/Game/dummy.h -working-directory /Users/runner/work/_temp/xcode -experimental-emit-module-separately -disable-cmo
+
+SwiftMergeGeneratedHeaders /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/DerivedSources/Game-Swift.h /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game-Swift.h (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game-Swift.h -o /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/DerivedSources/Game-Swift.h
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos/Game.swiftmodule/arm64-apple-ios.swiftmodule /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game.swiftmodule (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game.swiftmodule /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos/Game.swiftmodule/arm64-apple-ios.swiftmodule
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos/Game.swiftmodule/arm64-apple-ios.swiftdoc /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game.swiftdoc (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game.swiftdoc /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos/Game.swiftmodule/arm64-apple-ios.swiftdoc
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos/Game.swiftmodule/arm64-apple-ios.abi.json /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game.abi.json (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game.abi.json /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos/Game.swiftmodule/arm64-apple-ios.abi.json
+
+CompileC /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/dummy-ea702f2af9447c4f35c5ec05c1a110ce.o /Users/runner/work/_temp/xcode/Game/dummy.cpp normal arm64 c++ com.apple.compilers.llvm.clang.1_0.compiler (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    
+    Using response file: /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/82b82416624d2658e5098eb0a28c15c5-common-args.resp
+    
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x c++ -ivfsstatcache /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -target arm64-apple-ios15.0 -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Werror\=deprecated-objc-isa-usage -Werror\=objc-root-class -Wno-non-virtual-dtor -Wno-overloaded-virtual -Wno-exit-time-destructors -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wno-non-literal-null-conversion -Wno-objc-literal-conversion -Wshorten-64-to-32 -Wno-newline-eof -Wno-c++11-extensions -Wno-implicit-fallthrough -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -fstrict-aliasing -Wdeprecated-declarations -Winvalid-offsetof -Wno-sign-conversion -Wno-infinite-recursion -Wno-move -Wno-comma -Wno-block-capture-autoreleasing -Wno-strict-prototypes -Wno-range-loop-analysis -Wno-semicolon-before-method-body @/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/82b82416624d2658e5098eb0a28c15c5-common-args.resp -MMD -MT dependencies -MF /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/dummy-ea702f2af9447c4f35c5ec05c1a110ce.d --serialize-diagnostics /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/dummy-ea702f2af9447c4f35c5ec05c1a110ce.dia -c /Users/runner/work/_temp/xcode/Game/dummy.cpp -o /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/dummy-ea702f2af9447c4f35c5ec05c1a110ce.o
+
+SwiftDriverJobDiscovery normal arm64 Compiling GeneratedAssetSymbols.swift (in target 'Game' from project 'Game')
+
+SwiftDriver\ Compilation Game normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Game -O @/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios15.0 -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos -F /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos -F . -F Game -F Game.xcframework -F MoltenVK.xcframework -F libgodot_camera.visionos.debug.xcframework -F libgodot_camera.visionos.release.xcframework -F Game/dylibs -F Game.xcframework/ios-arm64 -F Game.xcframework/ios-arm64_x86_64-simulator -F MoltenVK.xcframework/ios-arm64 -F MoltenVK.xcframework/ios-arm64_x86_64-simulator -F libgodot_camera.visionos.debug.xcframework/xros-arm64 -F libgodot_camera.visionos.debug.xcframework/xros-arm64-simulator -F libgodot_camera.visionos.release.xcframework/xros-arm64 -F libgodot_camera.visionos.release.xcframework/xros-arm64-simulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-generated-files.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-own-target-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game-project-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game-Swift.h -import-objc-header /Users/runner/work/_temp/xcode/Game/dummy.h -working-directory /Users/runner/work/_temp/xcode -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/Game normal (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++ -Xlinker -reproducible -target arm64-apple-ios15.0 -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -Os -L/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/EagerLinkingTBDs/Release-iphoneos -L/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos -L. -LGame -LGame.xcframework -LMoltenVK.xcframework -Llibgodot_camera.visionos.debug.xcframework -Llibgodot_camera.visionos.release.xcframework -LGame/dylibs -LGame.xcframework/ios-arm64 -LGame.xcframework/ios-arm64_x86_64-simulator -LMoltenVK.xcframework/ios-arm64 -LMoltenVK.xcframework/ios-arm64_x86_64-simulator -Llibgodot_camera.visionos.debug.xcframework/xros-arm64 -Llibgodot_camera.visionos.debug.xcframework/xros-arm64-simulator -Llibgodot_camera.visionos.release.xcframework/xros-arm64 -Llibgodot_camera.visionos.release.xcframework/xros-arm64-simulator -F/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/EagerLinkingTBDs/Release-iphoneos -F/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos -F. -FGame -FGame.xcframework -FMoltenVK.xcframework -Flibgodot_camera.visionos.debug.xcframework -Flibgodot_camera.visionos.release.xcframework -FGame/dylibs -FGame.xcframework/ios-arm64 -FGame.xcframework/ios-arm64_x86_64-simulator -FMoltenVK.xcframework/ios-arm64 -FMoltenVK.xcframework/ios-arm64_x86_64-simulator -Flibgodot_camera.visionos.debug.xcframework/xros-arm64 -Flibgodot_camera.visionos.debug.xcframework/xros-arm64-simulator -Flibgodot_camera.visionos.release.xcframework/xros-arm64 -Flibgodot_camera.visionos.release.xcframework/xros-arm64-simulator -filelist /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game_lto.o -Xlinker -final_output -Xlinker /Applications/Game.app/Game -Xlinker -dependency_info -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game_dependency_info.dat -stdlib\=libc++ -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game.swiftmodule @/Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game-linker-args.resp -lMoltenVK -lgodot -o /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/Game
+
+LinkAssetCatalog /Users/runner/work/_temp/xcode/Game/Images.xcassets (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    builtin-linkAssetCatalog --thinned /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app --plist-output /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/AppIcon60x60@2x.png (in target 'Game' from project 'Game')
+note: Emplaced /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/Assets.car (in target 'Game' from project 'Game')
+note: Emplaced /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/AppIcon76x76@2x~ipad.png (in target 'Game' from project 'Game')
+
+ProcessInfoPlistFile /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/Info.plist /Users/runner/work/_temp/xcode/Game/Game-Info.plist (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    builtin-infoPlistUtility /Users/runner/work/_temp/xcode/Game/Game-Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/PkgInfo -expandbuildsettings -format binary -platform iphoneos -additionalcontentfile /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Launch\ Screen-SBPartialInfo.plist -additionalcontentfile /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/assetcatalog_generated_info.plist -requiredArchitecture arm64 -o /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/Info.plist
+warning: The value for NSMicrophoneUsageDescription must be a non-empty string. (in target 'Game' from project 'Game')
+warning: The value for NSPhotoLibraryUsageDescription must be a non-empty string. (in target 'Game' from project 'Game')
+warning: The value for NSCameraUsageDescription must be a non-empty string. (in target 'Game' from project 'Game')
+
+ExtractAppIntentsMetadata (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/5f4a441a6d0a11f2e9b28c67384263afe92320f7/Metal.xctoolchain --module-name Game --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 15.0 --bundle-identifier org.example.game --output /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app --target-triple arm64-apple-ios15.0 --binary-file /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/Game --dependency-file /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game_dependency_info.dat --stringsdata-file /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game.SwiftFileList --metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game.DependencyMetadataFileList --static-metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Objects-normal/arm64/Game.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-28 03:51:42.496 appintentsmetadataprocessor[5035:19896] Starting appintentsmetadataprocessor export
+2026-12-28 03:51:42.533 appintentsmetadataprocessor[5035:19896] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+GenerateDSYMFile /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos/Game.app.dSYM /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/Game (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/Game -o /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/Release-iphoneos/Game.app.dSYM
+
+CopySwiftLibs /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/Game --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/Frameworks --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/PlugIns --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/SystemExtensions --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/Extensions --platform iphoneos --toolchain /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/5f4a441a6d0a11f2e9b28c67384263afe92320f7/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/Frameworks --unsigned-destination /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/BuildProductsPath/SwiftSupport --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+Ignoring --strip-bitcode because --sign was not passed
+
+AppIntentsSSUTraining (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/Info.plist --temp-dir-path /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/ssu --bundle-id org.example.game --product-path /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app --extracted-metadata-path /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/Metadata.appintents --deployment-postprocessing --metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/IntermediateBuildFilesPath/Game.build/Release-iphoneos/Game.build/Game.DependencyMetadataFileList --source-file /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/Info.plist --archive-ssu-assets
+2026-12-28 03:51:42.623 appintentsnltrainingprocessor[5042:19908] Parsing options for appintentsnltrainingprocessor
+2026-12-28 03:51:42.626 appintentsnltrainingprocessor[5042:19908] Starting AppIntents SSU YAML Generation
+2026-12-28 03:51:42.636 appintentsnltrainingprocessor[5042:19908] No AppShortcuts found - Skipping.
+
+Strip /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/Game (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -D /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app/Game
+
+SetOwnerAndGroup runner:staff /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    /usr/sbin/chown -RH runner:staff /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app
+
+SetMode u+w,go-w,a+rX /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    /bin/chmod -RH u+w,go-w,a+rX /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app
+
+RegisterExecutionPolicyException /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    builtin-RegisterExecutionPolicyException /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app
+
+Validate /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    builtin-validationUtility /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app -validate-for-store -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app (in target 'Game' from project 'Game')
+    cd /Users/runner/work/_temp/xcode
+    /usr/bin/touch -c /Users/runner/Library/Developer/Xcode/DerivedData/Game-bxivbaarledtehdufqxifzlwbpkg/Build/Intermediates.noindex/ArchiveIntermediates/Game/InstallationBuildProductsLocation/Applications/Game.app
+
+** ARCHIVE SUCCEEDED **
+
